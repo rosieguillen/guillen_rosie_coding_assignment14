@@ -1,0 +1,7 @@
+services:
+  portfolio:
+    build: .
+    image: guillen_rosie_assignment14:local
+    container_name: guillen_rosie_coding_assignment14
+    ports:
+      - '127.0.0.1:5575:5575'

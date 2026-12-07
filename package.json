@@ -1,0 +1,56 @@
+{
+  "name": "rosie-guillen-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-scripts": "5.0.1",
+    "@testing-library/react": "13.4.0",
+    "@testing-library/jest-dom": "5.17.0",
+    "styled-components": "6.1.19"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "lint": "eslint src --ext .js,.jsx,.ts,.tsx --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "storybook": "storybook dev -p 6006 --no-open",
+    "build-storybook": "storybook build --disable-telemetry",
+    "prepare": "husky",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test -- --watchAll=false --runInBand",
+    "build:site": "npm run build && npm run build-storybook && node scripts/copy-storybook.cjs"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "typescript": "4.9.5",
+    "@types/react": "18.2.79",
+    "@types/react-dom": "18.2.25",
+    "@types/jest": "27.5.2",
+    "@types/node": "18.19.76",
+    "storybook": "8.6.14",
+    "@storybook/react": "8.6.14",
+    "@storybook/react-vite": "8.6.14",
+    "@storybook/addon-essentials": "8.6.14",
+    "@storybook/addon-a11y": "8.6.14",
+    "vite": "5.4.21",
+    "eslint": "8.57.1",
+    "prettier": "3.6.2",
+    "husky": "9.1.7",
+    "@testing-library/user-event": "14.6.1"
+  }
+}

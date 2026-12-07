@@ -1,0 +1,7 @@
+node_modules/
+build/
+storybook-static/
+coverage/
+package-lock.json
+.husky/_/
+public/*.svg

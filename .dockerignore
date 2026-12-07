@@ -1,0 +1,8 @@
+node_modules
+build
+.git
+coverage
+*.zip
+npm-debug.log*
+storybook-static
+.husky/_
